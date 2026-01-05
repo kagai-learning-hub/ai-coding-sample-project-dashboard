@@ -25,7 +25,7 @@
 ## プロジェクト構成
 
 ```
-klh-workshop-sample/
+ai-coding-sample-project-dashboard/
 ├── index.html                 # エントリーポイントHTML
 ├── package.json               # 依存関係定義
 ├── vite.config.ts             # Vite設定
@@ -62,7 +62,7 @@ klh-workshop-sample/
 ```bash
 # リポジトリをクローン
 git clone <repository-url>
-cd klh-workshop-sample
+cd ai-coding-sample-project-dashboard
 
 # 依存関係をインストール
 npm install
